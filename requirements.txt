@@ -1,0 +1,1 @@
+# No external pip packages required. QGIS supplies PyQGIS and Qt bindings.

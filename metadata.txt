@@ -1,0 +1,13 @@
+[general]
+name=SERVING TERMINAL POINTS
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.22
+version=1.0.5
+author=ANAND MAURYA SUMO
+email=MAURYAANAND2015@GMAIL.COM
+description=Wirelimit serving terminal address count QC with selectable parcel, wirelimit and address layers.
+category=Vector
+about=Checks expected unique logical addresses per wirelimit and flags parcels containing multiple address points.
+repository=https://github.com/anandmauryasumo-star/SERVING_TERMINAL_POINTS
+tracker=https://github.com/anandmauryasumo-star/SERVING_TERMINAL_POINTS/issues
+homepage=https://github.com/anandmauryasumo-star/SERVING_TERMINAL_POINTS
